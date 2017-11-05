@@ -5,3 +5,6 @@
 
 ### restrictions
 Chromeでしか動作しません。
+
+### results
+[assessment results](Results)
